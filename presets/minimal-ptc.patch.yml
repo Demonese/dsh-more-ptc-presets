@@ -46,3 +46,5 @@
                   tailChars: 1024
           - id: tool-registry-ptc
             name: '@deepseek-ai/dsh-tool-registry-ptc'
+          - id: restrict-host-tools
+            name: '@local/dsh-more-ptc-presets/restrict'

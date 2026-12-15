@@ -9,6 +9,7 @@
     "./icon": "./icon.svg",
     "./presets/*.patch.yml": "./presets/*.patch.yml",
     "./docs/*.md": "./docs/*.md",
+    "./restrict": "./restrict.js",
     "./package.json": "./package.json"
   },
   "files": [
@@ -16,6 +17,7 @@
     "docs/*.md",
     "locale/*.json",
     "icon.svg",
+    "restrict.js",
     "README.md"
   ],
   "engines": {
