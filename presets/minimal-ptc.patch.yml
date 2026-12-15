@@ -6,7 +6,7 @@
       config:
         id: minimal-ptc
         name: "极简 PTC 模式"
-        description: "只保留 run_code、文件读写、Shell 与后台任务工具，并启用 AGENTS.md、上下文压缩和工具结果裁剪的极简 PTC 预设。"
+        description: "提供文件读写、Shell、后台任务工具，并包含基本的 AGENTS.md、上下文压缩、工具结果裁剪支持。"
         order: 6
         plugins:
           - id: persona

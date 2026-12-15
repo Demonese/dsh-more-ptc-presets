@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "More PTC presets",
-    "description": "Adds the 极简 PTC 模式 preset to the agent preset roster. Its only direct tool is run_code; programs call the read, read_image, write, edit, and apply_patch file tools, the platform's bash or pwsh shell tool with run_in_background, and the job_output, job_list, and job_kill background-job tools through the generated SDK. It retains AGENTS.md instructions, automatic and manual context compaction, and tool-result pruning. File search, skills, planning, goals, delegation, web access, documents, and plugin management are omitted, as is the time context. The bundle makes no model requests or network calls by itself and does not change the default preset; disabling it removes its presets from the roster. Requires DSH 0.3.0-rc.2."
+    "description": "Provide more PTC presets for DeepSeek Harness."
   }
 }

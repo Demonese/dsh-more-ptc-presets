@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "private": true,
   "type": "module",
-  "description": "Extra PTC agent presets, starting with 极简 PTC 模式.",
+  "description": "More DeepSeek Harness PTC presets.",
   "exports": {
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg",
