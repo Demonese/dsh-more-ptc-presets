@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-more-ptc-presets",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Extra PTC agent presets, starting with 极简 PTC 模式.",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./presets/*.patch.yml": "./presets/*.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "presets/*.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./presets/minimal-ptc.patch.yml"
+      ]
+    }
+  }
+}

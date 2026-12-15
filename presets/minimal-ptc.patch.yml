@@ -1,0 +1,48 @@
+# Agent preset minimal-ptc. Keep one declaration per preset file and list the
+# file in package.json `dsh.bundle.patch`; adding a preset never edits this one.
+- insert:
+    - id: preset-minimal-ptc
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: minimal-ptc
+        name: "极简 PTC 模式"
+        description: "只保留 run_code、文件读写、Shell 与后台任务工具，并启用 AGENTS.md、上下文压缩和工具结果裁剪的极简 PTC 预设。"
+        order: 6
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: You are a coding agent powered by the {{model}} model.
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 65536
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+          - id: tool-registry-ptc
+            name: '@deepseek-ai/dsh-tool-registry-ptc'
